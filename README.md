@@ -52,10 +52,7 @@ There are a few ways to install and run the **DeepSeek RAG Chatbot**:
 This is the easiest way to get started. The `install.sh` script automates the setup process.
 
 1.  **Clone the Repository:**
-    ```bash
-    git clone https://github.com/SaiAkhil066/DeepSeek-RAG-Chatbot.git
-    cd DeepSeek-RAG-Chatbot
-    ```
+  
 
 2.  **Run the Installation Script:**
     Make sure the script is executable, then run it:
@@ -88,8 +85,6 @@ This is the easiest way to get started. The `install.sh` script automates the se
 
 ### **Step A: Clone the Repository & Install Dependencies**
 ```
-git clone https://github.com/SaiAkhil066/DeepSeek-RAG-Chatbot.git
-cd DeepSeek-RAG-Chatbot
 
 # Create a virtual environment
 python -m venv venv
